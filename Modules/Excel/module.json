@@ -1,0 +1,11 @@
+{
+    "name": "Excel",
+    "alias": "excel",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Excel\\App\\Providers\\ExcelServiceProvider"
+    ],
+    "files": []
+}

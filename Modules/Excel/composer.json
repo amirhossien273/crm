@@ -1,0 +1,31 @@
+{
+    "name": "nwidart/excel",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Excel\\": "",
+            "Modules\\Excel\\App\\": "app/",
+            "Modules\\Excel\\Database\\Factories\\": "database/factories/",
+            "Modules\\Excel\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Excel\\Tests\\": "tests/"
+        }
+    }
+}
